@@ -5,15 +5,7 @@
       "name": "Semester 1",
       "year": 2026,
       "meetings": [
-        { "date": "August 25" },
-        { "date": "September 8" },
-        { "date": "September 22" },
-        { "date": "October 6" },
-        { "date": "October 20" },
-        { "date": "November 3" },
-        { "date": "November 17" },
-        { "date": "December 1" },
-        { "date": "December 15" }
+        { "date": "December 8" }
       ]
     },
     {
@@ -26,8 +18,10 @@
         { "date": "February 23" },
         { "date": "March 9" },
         { "date": "March 23" },
-        { "date": "April 6" },
-        { "date": "April 20" }
+        { "date": "April 13" },
+        { "date": "April 27" },
+        { "date": "May 11" },
+        { "date": "May 25" }
       ]
     }
   ]

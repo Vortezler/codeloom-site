@@ -13,7 +13,7 @@ export default function Home() {
         </p>
         <h1 className="mt-3 text-4xl font-extrabold tracking-tight sm:text-5xl">Codeloom</h1>
         <p className="mx-auto mt-4 max-w-2xl text-balance text-text-muted">
-          Codeloom is Jones Middle School's Python, AI, and Machine Learning program. We meet biweekly to build
+          Codeloom is Jones Middle School's Python, AI, and Machine Learning program. We meet on the 2nd and 4th Tuesday of every month to build
           real projects, learn core programming concepts, and level up together — no experience required.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
@@ -33,7 +33,7 @@ export default function Home() {
       </section>
 
       <section className="grid gap-4 sm:grid-cols-3">
-        <InfoCard label="Meeting cadence" value="Biweekly" detail="Every other week during the school year." />
+        <InfoCard label="Meeting cadence" value="2nd & 4th Tuesdays" detail="Every month, skipping school holidays." />
         <InfoCard label="Registration fee" value="$30 one-time" detail="Covers materials for the whole year." />
         <InfoCard label="Snacks" value="Included" detail="Every meeting. Yes, really." />
       </section>
